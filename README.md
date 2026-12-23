@@ -76,7 +76,7 @@ Model performance is evaluated on the evaluation split using aggregate metrics r
 ## SDAIA Academy & Submission Notes
 
 - **Program:** Natural Language Processing with Transformers — SDAIA Academy Final Project.
-- **SDAIA Academy Repository / Resource Link:** `https://github.com/SDAIAAcademy`
+- **SDAIA Academy Repository / Resource Link:** [https://github.com/SDAIAAcademy](https://github.com/SDAIAAcademy)
 - **Submission Checklist:**
   - Notebook completed with saved outputs for approved non-sensitive examples and aggregate metrics.
   - Notebook and `README.md` uploaded to GitHub, with the repository link submitted via the instructor's Google Form.
