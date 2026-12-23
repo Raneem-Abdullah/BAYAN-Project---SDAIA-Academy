@@ -44,10 +44,6 @@ Model performance is evaluated on the evaluation split using aggregate metrics r
 | Sentiment Analysis | `TF-IDF + SVM` (`TfidfVectorizer` + `LinearSVC`) | `0.883` | `0.881` | Baseline model |
 | Sentiment Analysis | `BERT` (`bert-base-multilingual-cased`) | `0.906` | `0.903` | Outperforms baseline |
 
-### Additional Component Checks (Sample Outputs)
-- **NER (`Davlan/xlm-roberta-base-ner-hrl`):** Detected `PER` (`Khaled`, score `~0.999`) and `LOC` (`Riyadh`, score `~1.000`) on a sample sentence (`Khaled visited Riyadh in December`), with a tokenizer fallback warning noted during inference.
-- **Semantic Search & Re-ranking:** Re-ranking updated the top retrieved document IDs from `['B008293', 'B006876', 'B004452']` to `['B008371', 'B006897', 'B006876']`.
-- **Extractive Question Answering:** Returned `None` on the sample test check (`Answer: None`).
 
 ---
 
